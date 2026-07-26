@@ -34,18 +34,19 @@
 
 ### 📈 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arkarhein-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Arkar's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arkarhein-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api?username=Arkarhein-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Arkar's GitHub Stats" width="48%" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arkarhein-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  </p>
+  <p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </p>
 </div>
 
 ---
 
 ### ✍️ Random Dev Quote
-> *"Code is like humor. When you have to explain it, it’s bad."*
+> *"Simplicity is prerequisite for reliability."* — Edsger W. Dijkstra
 
 ---
 
