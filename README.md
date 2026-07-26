@@ -34,12 +34,12 @@
 
 ### 📈 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arkarhein-123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Arkar's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-123&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Arkarhein-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Arkar's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arkarhein-123&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arkarhein-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
@@ -51,7 +51,7 @@
 
 ### 📫 Connect with Me
 <p align="center">
-  <a href="https://github.com/Arkarhein-123">
+  <a href="https://github.com/Arkarhein-dev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/arkar-hein-dev/">
