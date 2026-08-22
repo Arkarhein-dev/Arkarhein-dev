@@ -1,6 +1,6 @@
 <div align="center">
   <h1 align="center">Hi there, I'm Arkar Hein!</h1>
-  <h3>🚀 Aspiring Java Full-Stack Developer</h3>
+  <h3>Aspiring Java Full-Stack Developer</h3>
   
   <p align="center">
     <img src="https://img.shields.io/badge/Frontend-React%20%2F%20Tailwind%20%2F%20Zustand-blue?style=for-the-badge&logo=react&logoColor=white" />
@@ -11,16 +11,16 @@
 
 ---
 
-### 💻 About Me
-- 🌱 Currently studying **Frontend Web Development** and **Backend with Java**.
-- 💡 Passionate about building web applications, clean architecture, and solving complex problems.
-- 🎯 Ultimate goal: Become a **Java Full-Stack Developer**.
-- 🧠 Sharpening my logic through **Data Structures & Algorithms (DSA)** and competitive programming.
-- ⚡ Focused on streamlining workflows, writing efficient code, and exploring modern software development practices.
+###  About Me
+- Currently studying **Frontend Web Development** and **Backend with Java**.
+- Passionate about building web applications, clean architecture, and solving complex problems.
+- Ultimate goal: Become a **Java Full-Stack Developer**.
+- Sharpening my logic through **Data Structures & Algorithms (DSA)** and competitive programming.
+- Focused on streamlining workflows, writing efficient code, and exploring modern software development practices.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 
 | Category | Technologies / Tools |
 | :--- | :--- |
@@ -32,19 +32,19 @@
 
 ---
 
-### 📈 GitHub Streak
+###  GitHub Streak
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
-### ✍️ Random Dev Quote
+###  Random Dev Quote
 > *"Simplicity is prerequisite for reliability."* — Edsger W. Dijkstra
 
 ---
 
-### 📫 Connect with Me
+###  Connect with Me
 <p align="center">
   <a href="https://github.com/Arkarhein-dev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
