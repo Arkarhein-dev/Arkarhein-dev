@@ -1,58 +1,71 @@
 <div align="center">
-  <h1 align="center">Hi there, I'm Arkar Hein!</h1>
-  <h3>Aspiring Java Full-Stack Developer</h3>
-  
-  <p align="center">
-    <img src="https://img.shields.io/badge/Frontend-React%20%2F%20Tailwind%20%2F%20Zustand-blue?style=for-the-badge&logo=react&logoColor=white" />
-    <img src="https://img.shields.io/badge/Backend-Spring%20Boot%20%2F%20Thymeleaf-orange?style=for-the-badge&logo=springboot&logoColor=white" />
-    <img src="https://img.shields.io/badge/Database-MySQL%20%2F%20Redis-blueviolet?style=for-the-badge&logo=mysql&logoColor=white" />
-  </p>
+
+# ARKAR HEIN
+### Java Full-Stack Developer
+
+*Building thoughtful web experiences with reliable backends and clean, maintainable code.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Arkarhein--dev-181717?style=flat-square&logo=github)](https://github.com/Arkarhein-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/arkar-hein-dev/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hein90510@gmail.com)
+
 </div>
 
 ---
 
-###  About Me
-- Currently studying **Frontend Web Development** and **Backend with Java**.
-- Passionate about building web applications, clean architecture, and solving complex problems.
-- Ultimate goal: Become a **Java Full-Stack Developer**.
-- Sharpening my logic through **Data Structures & Algorithms (DSA)** and competitive programming.
-- Focused on streamlining workflows, writing efficient code, and exploring modern software development practices.
+## Profile
 
----
+I'm a developer focused on **Java full-stack development**, building responsive interfaces and dependable server-side applications. I care about clear architecture, practical problem-solving, and creating software that is easy to use and maintain.
 
-###  Tech Stack & Tools
+- **Backend:** Java, Spring Boot, Spring Data JPA
+- **Frontend:** Angular and modern UI styling
+- **Currently sharpening:** full-stack development fundamentals, data structures, and algorithms
 
-| Category | Technologies / Tools |
-| :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Frontend & UI** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Shadcn UI](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-20232a?style=flat&logo=react&logoColor=white) |
-| **Backend & MVC** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white) ![Spring Framework](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat&logo=thymeleaf&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=spring-security&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) |
-| **Developer Tools** | ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellij-idea&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) |
+## Technology
 
----
-
-###  GitHub Streak
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+### Backend & Data
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### Frontend & UI
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![NG-ZORRO](https://img.shields.io/badge/NG--ZORRO-1677FF?style=for-the-badge&logo=antdesign&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Delivery & Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+## What I'm working toward
+
+I’m growing as a full-stack engineer by strengthening my Java and Angular skills, practicing problem-solving, and learning how to deliver software with dependable development workflows.
+
+## GitHub
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arkarhein-dev&theme=tokyonight&hide_border=true" alt="Arkar Hein's GitHub contribution streak" />
 </div>
 
 ---
 
-###  Random Dev Quote
-> *"Simplicity is prerequisite for reliability."* — Edsger W. Dijkstra
+<div align="center">
 
----
+> “Simplicity is prerequisite for reliability.” — Edsger W. Dijkstra
 
-###  Connect with Me
-<p align="center">
-  <a href="https://github.com/Arkarhein-dev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/arkar-hein-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:hein90510@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+**Thanks for stopping by. Feel free to connect!**
+
+</div>
